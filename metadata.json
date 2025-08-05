@@ -1,0 +1,9 @@
+{
+  "name": "Optimization of Signal Processing",
+  "description": "An AI-powered application from HERE AND NOW AI to analyze, optimize, and visualize communication, audio, and imaging signals, designed with passion for innovation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "prompt": ""
+}
